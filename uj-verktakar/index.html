@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="is">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>UJ verktakar</title>
+<meta name="claude:search" content="Stílhrein svört og hvít heimasíða fyrir verktakafyrirtæki, með húsmerki í hausnum með feitletruðu letri, ljósgráum köflum og ávölum myndum. Gestir sjá verkefni með síum, þjónustu, myndbönd, spurt og svarað, og geta haft samband í gegnum síma, tölvupóst eða form.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&display=swap">
+<style>
+/* Hreint og nútímalegt svart-hvítt: hvítur grunnur, ljósgráir kaflar til skiptis, nær-svart blek, ávalir hornar. */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1011);--alt:light-dark(#f6f6f5,#17181a);--ink:light-dark(#16181a,#f2f2f1);--soft:light-dark(#6b6f74,#a3a7ab);--line:light-dark(#e4e4e2,#2a2c2f);--card:light-dark(#ffffff,#1d1f21);--inv:light-dark(#16181a,#f2f2f1);--invink:light-dark(#ffffff,#16181a);--f:"IBM Plex Sans",system-ui,sans-serif}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 var(--f);overflow-x:clip}
+h1,h2,h3{margin:0;font-weight:700;line-height:1.08;text-wrap:balance}
+h2{font-size:clamp(30px,3.6vw,40px);letter-spacing:-.025em}
+p{margin:0}a{color:inherit}
+.w{max-width:1200px;margin:0 auto;padding-inline:clamp(16px,4vw,40px)}
+.sec{padding-block:clamp(64px,8vw,104px)}.alt{background:var(--alt)}
+.lead{color:var(--soft);font-size:18px;max-width:36em}
+.kick{display:flex;align-items:center;gap:8px;font-size:13px;font-weight:600;color:var(--soft);margin-bottom:16px}
+.kick::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--ink)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 20px;border-radius:8px;border:1px solid var(--inv);background:var(--inv);color:var(--invink);font:600 15px var(--f);text-decoration:none;cursor:pointer}
+.btn.o{background:var(--card);color:var(--ink);border-color:var(--line)}
+.btn:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible,summary:focus-visible,.chips button:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+.note{font-size:13px;color:var(--soft)}
+.ph{border-radius:14px;background:repeating-linear-gradient(135deg,transparent 0 14px,color-mix(in srgb,var(--ink) 6%,transparent) 14px 15px),color-mix(in srgb,var(--ink) 7%,var(--bg));display:flex;align-items:flex-end;padding:16px;color:var(--soft);font-size:14px;filter:grayscale(1)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+header{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+header .w{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:72px;padding-block:10px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:700;font-size:18px}
+.logo img{height:48px;width:auto;display:block}.lw{display:none}
+nav{display:flex;gap:26px}
+nav a{text-decoration:none;color:var(--soft);font-size:15px;font-weight:500}
+nav a:hover{color:var(--ink)}
+header .btn{min-height:40px;padding:0 16px;font-size:14px}
+@media(max-width:820px){nav{display:none}}
+</style>
+<header>
+  <div class="w">
+    <a class="logo" href="#top" aria-label="UJ verktakar, forsíða"><img class="lb" src="logo.png" alt="UJ verktakar"><img class="lw" src="logo-hvitt.png" alt="UJ verktakar"></a>
+    <nav aria-label="Aðalvalmynd"><a href="#verkefni">Verkefni</a><a href="#thjonusta">Þjónusta</a><a href="#myndbond">Myndbönd</a><a href="#um">Um okkur</a><a href="#samband">Hafa samband</a></nav>
+    <a class="btn" href="#samband">Hafa samband</a>
+  </div>
+</header>
+
+<style>
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,5vw,64px);align-items:center;padding-block:clamp(40px,6vw,80px)}
+.hero h1{font-size:clamp(38px,5.2vw,58px);letter-spacing:-.03em}
+.hero .lead{margin-top:20px}
+.acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.hero .pic{aspect-ratio:4/5;max-height:640px;width:100%;position:relative;overflow:hidden}
+.hero .pic svg{position:absolute;inset:12% 8% auto;width:84%;color:var(--ink);opacity:.85}
+.hero .pic span{position:relative}
+@media(max-width:820px){.hero{grid-template-columns:minmax(0,1fr)}.hero .pic{aspect-ratio:4/3}}
+</style>
+<section class="w hero" id="top">
+  <div>
+    <p class="kick">Verktaki á höfuðborgarsvæðinu og víðar</p>
+    <h1>Traust verktakavinna fyrir heimili, húsfélög og fyrirtæki</h1>
+    <p class="lead">UJ verktakar taka að sér verk af öllum stærðum. Skýr verð, snyrtilegt verksvæði og frágangur sem stenst tímans tönn.</p>
+    <div class="acts"><a class="btn" href="#verkefni">Skoða verkefni</a><a class="btn o" href="#samband">Fá tilboð</a></div>
+  </div>
+  <div class="ph pic" role="img" aria-label="Staður fyrir aðalmynd frá UJ verktökum">
+    <svg viewBox="0 0 400 300" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true">
+      <line x1="10" y1="270" x2="390" y2="270" stroke-width="3"/>
+      <path d="M90 270V150L200 80L310 150V270"/><path d="M75 158L200 70L325 158" stroke-width="3"/>
+      <rect x="115" y="175" width="44" height="50"/><rect x="241" y="175" width="44" height="50"/><rect x="178" y="200" width="44" height="70"/>
+      <g stroke-width="1.5"><line x1="325" y1="270" x2="325" y2="140"/><line x1="370" y1="270" x2="370" y2="140"/><line x1="315" y1="205" x2="380" y2="205" stroke-width="3"/><line x1="315" y1="140" x2="380" y2="140" stroke-width="3"/><line x1="325" y1="270" x2="370" y2="205"/><line x1="325" y1="205" x2="370" y2="140"/>
+      <line x1="40" y1="270" x2="40" y2="30"/><line x1="50" y1="270" x2="50" y2="30"/><path d="M40 250L50 235L40 220L50 205L40 190L50 175L40 160L50 145L40 130L50 115L40 100L50 85L40 70L50 55L40 40"/><line x1="15" y1="30" x2="260" y2="30" stroke-width="3"/><line x1="15" y1="40" x2="260" y2="40"/><rect x="12" y="40" width="22" height="20" fill="currentColor"/><line x1="240" y1="40" x2="240" y2="80" stroke-dasharray="4 4"/></g>
+    </svg>
+    <span>Aðalmynd frá UJ verktökum kemur hér</span>
+  </div>
+</section>
+
+<style>
+.top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:16px 40px;margin-bottom:32px}
+.top .lead{margin-top:12px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips button{min-height:40px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:500 14px var(--f);cursor:pointer}
+.chips button[aria-pressed=true]{background:var(--inv);color:var(--invink);border-color:var(--inv)}
+.gal{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.gal figure{margin:0}
+.gal .ph{aspect-ratio:4/3}
+.gal figcaption{margin-top:10px;font-style:italic;color:var(--soft);font-size:15px}
+@media(max-width:820px){.gal{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.gal{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="sec alt" id="verkefni">
+  <div class="w">
+    <div class="top">
+      <div><h2>Verkefni sem sýna hvað við gerum</h2><p class="lead">Nokkur nýleg verk. Smelltu á flokk til að sía.</p></div>
+      <div class="chips" id="chips" role="group" aria-label="Sía verkefni"></div>
+    </div>
+    <div class="gal" id="gal"></div>
+    <p class="note" style="margin-top:18px">Myndir frá UJ verktökum koma í þessa reiti, allar í svart-hvítu.</p>
+  </div>
+</section>
+
+<style>
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:26px}
+.card h3{font-size:19px;letter-spacing:-.01em;margin-bottom:8px}
+.card p{color:var(--soft);font-size:16px}
+</style>
+<section class="sec" id="thjonusta">
+  <div class="w">
+    <div class="top"><div><h2>Það sem við tökum að okkur</h2><p class="lead">Frá litlum viðgerðum upp í stærri framkvæmdir.</p></div></div>
+    <div class="cards" id="svc"></div>
+  </div>
+</section>
+
+<style>
+.vids{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(420px,100%),1fr));gap:18px}
+.vid{margin:0}
+.vid .ph{aspect-ratio:16/9;align-items:center;justify-content:center}
+.play{width:68px;height:68px;border-radius:50%;background:var(--inv);display:grid;place-items:center}
+.play::after{content:"";border-left:18px solid var(--invink);border-top:11px solid transparent;border-bottom:11px solid transparent;margin-left:5px}
+.vid figcaption{margin-top:12px;display:flex;justify-content:space-between;gap:12px;font-weight:600}
+.vid figcaption span{color:var(--soft);font-weight:400;font-size:15px}
+</style>
+<section class="sec alt" id="myndbond">
+  <div class="w">
+    <div class="top"><div><h2>Myndbönd af verkstað</h2><p class="lead">Sjáðu hvernig verkin ganga fyrir sig, frá fyrsta degi til lokafrágangs.</p></div></div>
+    <div class="vids">
+      <figure class="vid"><div class="ph"><span class="play" aria-hidden="true"></span></div><figcaption>Verk frá upphafi til enda<span>Myndband kemur</span></figcaption></figure>
+      <figure class="vid"><div class="ph"><span class="play" aria-hidden="true"></span></div><figcaption>Á verkstað<span>Myndband kemur</span></figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<style>
+.about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,5vw,64px);align-items:center}
+.about .ph{aspect-ratio:4/3}
+.about .txt{display:grid;gap:16px}
+.about .txt p:not(.note){color:var(--soft);font-size:18px}
+.vals{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(200px,100%),1fr));gap:28px;margin-top:clamp(48px,6vw,72px);padding-top:32px;border-top:1px solid var(--line)}
+.vals b{display:block;font-size:17px;margin-bottom:6px}
+.vals p{color:var(--soft);font-size:15px}
+@media(max-width:820px){.about{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="sec" id="um">
+  <div class="w">
+    <div class="about">
+      <div class="ph">Mynd af teyminu kemur hér</div>
+      <div class="txt">
+        <h2>Íslenskt verktakafyrirtæki með fagmennsku í fyrirrúmi</h2>
+        <p>Hjá UJ verktökum talar þú við sama fólkið frá fyrsta símtali þar til verkinu er lokið. Við leggjum áherslu á heiðarleg samskipti og vinnu sem við erum stolt af.</p>
+        <p class="note">Sýnishornstexti. Kemur í staðinn fyrir texta frá UJ verktökum.</p>
+      </div>
+    </div>
+    <div class="vals" id="vals"></div>
+  </div>
+</section>
+
+<style>
+.faq{display:grid;gap:10px;max-width:820px}
+.faq details{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:0 22px}
+.faq summary{min-height:60px;display:flex;align-items:center;justify-content:space-between;gap:16px;font-weight:600;cursor:pointer;list-style:none}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-size:22px;font-weight:400;color:var(--soft)}
+.faq details[open] summary::after{content:"−"}
+.faq details p{color:var(--soft);padding-bottom:20px}
+</style>
+<section class="sec alt" id="spurt">
+  <div class="w">
+    <div class="top"><div><h2>Spurt og svarað</h2></div></div>
+    <div class="faq" id="faq"></div>
+  </div>
+</section>
+
+<style>
+.ct{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(32px,5vw,72px)}
+.ct .acts{margin-top:26px}
+.ct dl{margin:32px 0 0;display:grid;gap:14px}
+.ct dt{font-size:13px;color:var(--soft)}.ct dd{margin:0;font-weight:600;overflow-wrap:anywhere}
+form{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:clamp(20px,3vw,32px);display:grid;gap:14px}
+.row{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(200px,100%),1fr));gap:14px}
+label{display:grid;gap:6px;font-size:14px;font-weight:600}
+input,textarea{font:16px var(--f);color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:12px 14px;width:100%}
+textarea{min-height:130px;resize:vertical}
+form .btn{justify-self:start}
+#msg{min-height:1.5em;font-size:15px;color:var(--soft)}
+.hp{position:absolute;left:-9999px}
+@media(max-width:820px){.ct{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="sec" id="samband">
+  <div class="w ct">
+    <div>
+      <h2>Hafðu samband</h2>
+      <p class="lead" style="margin-top:14px">Segðu okkur frá verkinu og við gefum þér verðtilboð. Við svörum yfirleitt samdægurs.</p>
+      <div class="acts"><a class="btn" href="tel:+3548451715">Hringja 845 1715</a><a class="btn o" href="mailto:ujverktakar@gmail.com">Senda tölvupóst</a></div>
+      <dl><div><dt>Sími</dt><dd>845 1715</dd></div><div><dt>Netfang</dt><dd>ujverktakar@gmail.com</dd></div></dl>
+    </div>
+    <form id="form" name="fyrirspurn" method="POST" data-netlify="true" netlify-honeypot="bot-field">
+      <input type="hidden" name="form-name" value="fyrirspurn">
+      <p class="hp"><label>Ekki fylla út <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
+      <div class="row">
+        <label for="f-nafn">Nafn<input id="f-nafn" name="nafn" required autocomplete="name"></label>
+        <label for="f-simi">Sími eða netfang<input id="f-simi" name="samband" required></label>
+      </div>
+      <label for="f-verk">Lýsing á verki<textarea id="f-verk" name="verk" required placeholder="Til dæmis: nýr sólpallur við einbýlishús"></textarea></label>
+      <button class="btn" type="submit">Senda fyrirspurn</button>
+      <p id="msg" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+
+<style>
+footer{background:var(--inv);color:var(--invink);padding-block:40px}
+footer .w{display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px;font-size:15px}
+footer .logo img{height:64px}
+footer .lb{display:none}footer .lw{display:block}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) header .lb,:root:not([data-theme=light]) footer .lw{display:none}:root:not([data-theme=light]) header .lw,:root:not([data-theme=light]) footer .lb{display:block}}
+:root[data-theme=dark] header .lb,:root[data-theme=dark] footer .lw{display:none}:root[data-theme=dark] header .lw,:root[data-theme=dark] footer .lb{display:block}
+footer span{opacity:.75}
+</style>
+<footer><div class="w"><a class="logo" href="#top" aria-label="UJ verktakar, forsíða"><img class="lb" src="logo.png" alt="UJ verktakar"><img class="lw" src="logo-hvitt.png" alt="UJ verktakar"></a><span>845 1715 · ujverktakar@gmail.com</span><span>Vefur: Síðuplan</span></div></footer>
+
+<script>
+{
+const esc=s=>s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const items=[['Nýbygging','Nýbyggingar'],['Klæðning á einbýlishúsi','Utanhúss'],['Nýr sólpallur','Pallar'],['Endurbætur innanhúss','Innanhúss'],['Þakvinna','Utanhúss'],['Frágangur','Innanhúss']];
+const cats=['Allt',...new Set(items.map(i=>i[1]))];
+const gal=document.getElementById('gal'),chips=document.getElementById('chips');
+const draw=c=>{gal.innerHTML=items.filter(i=>c==='Allt'||i[1]===c).map(([t])=>`<figure><div class="ph">Mynd kemur</div><figcaption>${esc(t)}</figcaption></figure>`).join('')};
+chips.innerHTML=cats.map((c,i)=>`<button type="button" aria-pressed="${i===0}" data-c="${esc(c)}">${esc(c)}</button>`).join('');
+chips.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;chips.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));draw(b.dataset.c)});
+draw('Allt');
+const svc=[['Nýbyggingar','Uppsteypa, smíði og frágangur á íbúðar- og atvinnuhúsnæði.'],['Viðhald og endurbætur','Gluggaskipti, klæðningar og almennt viðhald fyrir heimili og húsfélög.'],['Innanhússframkvæmdir','Breytingar innanhúss, veggir, gólf og frágangur.'],['Pallar og girðingar','Sólpallar, skjólveggir og girðingar sem standast íslenskt veður.'],['Þök','Þakviðgerðir, nýtt þakjárn og frágangur á rennum.'],['Lóðir og frágangur','Undirbúningur lóða og frágangur utanhúss.']];
+document.getElementById('svc').innerHTML=svc.map(([h,p])=>`<div class="card"><h3>${h}</h3><p>${p}</p></div>`).join('');
+const vals=[['Föst verðtilboð','Þú veist hvað verkið kostar áður en við byrjum.'],['Stundvísi','Við mætum þegar við segjumst mæta.'],['Snyrtilegt verksvæði','Við göngum frá eftir okkur á hverjum degi.'],['Sama fólkið alla leið','Einn tengiliður frá fyrsta símtali til verkloka.']];
+document.getElementById('vals').innerHTML=vals.map(([b,p])=>`<div><b>${b}</b><p>${p}</p></div>`).join('');
+const faq=[['Hvað kostar að fá tilboð?','Ekkert. Við skoðum verkið og gefum þér fast verðtilboð án skuldbindingar.'],['Hversu fljótt getið þið byrjað?','Það fer eftir verkefnastöðu hverju sinni. Hafðu samband og við segjum þér hvenær við getum byrjað.'],['Takið þið að ykkur lítil verk?','Já, við tökum að okkur bæði lítil og stór verk.'],['Hvar vinnið þið?','Á höfuðborgarsvæðinu og nágrenni. Hafðu samband vegna verka annars staðar.']];
+document.getElementById('faq').innerHTML=faq.map(([q,a])=>`<details><summary>${q}</summary><p>${a}</p></details>`).join('')+'<p class="note">Sýnishornssvör. UJ verktakar staðfesta.</p>';
+const f=document.getElementById('form'),m=document.getElementById('msg');
+f.addEventListener('submit',e=>{
+  e.preventDefault();
+  if(/claude|usercontent/.test(location.hostname)||location.protocol==='file:'){m.textContent='Sýnishorn: formið sendir fyrirspurnir þegar vefurinn er kominn í loftið.';return}
+  m.textContent='Sendi…';
+  fetch('/',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:new URLSearchParams(new FormData(f)).toString()})
+    .then(r=>{if(!r.ok)throw 0;f.reset();m.textContent='Takk! Fyrirspurnin er komin til okkar.'})
+    .catch(()=>{m.textContent='Það tókst ekki að senda. Hringdu í 845 1715.'});
+});
+}
+</script>
+</body>
+</html>
